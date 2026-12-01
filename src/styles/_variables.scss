@@ -6,7 +6,7 @@ $pf-primary-font: "IBM Plex Mono", ui-monospace, monospace;
 $pf-secondary-font: "IBM Plex Sans", system-ui, sans-serif;
 
 // Surface
-// The site has exactly one theme (see CLAUDE.md), so the page background is
+// The site has exactly one theme (see AGENTS.md), so the page background is
 // pinned rather than inherited from the browser canvas. Keep in sync with the
 // `theme-color` meta tag in src/layouts/Layout.astro and public/manifest.json.
 $pf-page-bg: #fbfaf7;

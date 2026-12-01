@@ -47,7 +47,7 @@ Typst CV.
 ## Constraints
 
 - **One theme only.** No dark mode, no `prefers-color-scheme` branch, no
-  toggle, no per-user persistence. Per `CLAUDE.md`, if a colour is wrong the
+  toggle, no per-user persistence. Per `AGENTS.md`, if a colour is wrong the
   colour changes — an alternative is never added alongside it. The theme stays
   pinned: explicit `background-color` plus `color-scheme: light`, kept in sync
   with the `theme-color` meta tag in `src/layouts/Layout.astro` and
