@@ -70,12 +70,12 @@
   ]
 }
 
-#r-section("Professional Experience")[
-  #render-experience(prof-exp)
-]
-
 #r-section("Research Experience")[
   #render-experience(research-exp)
+]
+
+#r-section("Professional Experience")[
+  #render-experience(prof-exp)
 ]
 
 #r-section("Scholarships & Grants")[
@@ -102,22 +102,6 @@
   #render-string-list(reviewing)
 ]
 
-#r-section("Workshops Attended")[
-  #render-string-list(workshops)
-]
-
-#r-section("Selected Projects")[
-  #render-projects(projects)
-]
-
-#r-section("Technical Skills")[
-  #render-skills(skills)
-]
-
-#r-section("Certifications")[
-  #render-certifications(certifications)
-]
-
 #r-section("Mentoring")[
   #render-string-list(mentoring)
 ]
@@ -126,6 +110,22 @@
   #render-open-source(open-source)
 ]
 
+#r-section("Selected Projects")[
+  #render-projects(projects)
+]
+
+#r-section("Workshops Attended")[
+  #render-string-list(workshops)
+]
+
 #r-section("Volunteering & Committee Positions")[
   #render-string-list(volunteering)
+]
+
+#r-section("Technical Skills")[
+  #render-skills(skills)
+]
+
+#r-section("Certifications")[
+  #render-certifications(certifications)
 ]

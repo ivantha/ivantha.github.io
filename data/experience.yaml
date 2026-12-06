@@ -70,7 +70,7 @@
       include_in: [academic]
     - text: "Co-authored a survey of deepfake detection for South Asia, under review at ACM Computing Surveys."
       include_in: [academic]
-    - text: "Built the annotation interface and data-collection pipeline for a South Asian deepfake detection model, in an international collaboration spanning Sri Lanka, Nepal, Pakistan, and Switzerland."
+    - text: "Built the annotation interface and data-collection pipeline for a South Asian deepfake dataset, in an international collaboration spanning Sri Lanka, Nepal, Pakistan, and Switzerland."
     - text: "Co-authoring research on culturally-contextualised media-literacy interventions for AI-generated content in Global South settings."
       include_in: [academic]
 
