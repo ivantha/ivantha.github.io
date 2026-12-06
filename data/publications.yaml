@@ -54,8 +54,8 @@ items:
     include_in: [academic, casual]
     year: 2025
     authors:
-      - { name: "O. Mudannayake", self: true }
-      - { name: "A. Indika" }
+      - { name: "O. Mudannayake", self: true, equal_contribution: true }
+      - { name: "A. Indika", equal_contribution: true }
       - { name: "U. Jayasinghe" }
       - { name: "G. M. Lee" }
       - { name: "J. Alawatugoda" }

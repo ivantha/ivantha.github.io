@@ -88,8 +88,8 @@
     - text: "Designed the translation backend for a low-code system compiling graph-structured workflows into executable code."
       stack: "Python, LlamaIndex, OpenAI, Anthropic"
       include_in: [academic, casual]
-    - text: "Engineered a multi-transport LLM gateway (REST and gRPC) with Postgres-backed key rotation, vendor allow/deny policies, OpenAI/Anthropic fallback, and request-level tracing, serving production LLM traffic peaking at 500K requests/day."
-      text_casual: "Engineered a multi-transport LLM gateway (REST/gRPC) with key rotation, vendor fallback (OpenAI/Anthropic), and request-level tracing, serving production traffic peaking at 500K requests/day."
+    - text: "Engineered a multi-transport LLM gateway (REST and gRPC) with Postgres-backed key rotation, vendor allow/deny policies, OpenAI/Anthropic fallback, and request-level tracing."
+      text_casual: "Engineered a multi-transport LLM gateway (REST/gRPC) with key rotation, vendor fallback (OpenAI/Anthropic), and request-level tracing."
       stack: "NestJS, TypeScript, PostgreSQL, gRPC, OpenAI, Anthropic"
     - text: "Implemented a Celery-on-SQS transcript evaluation service with Pydantic-enforced response schemas, streamed scoring via an internal OpenAI proxy, and Postgres-backed result sync with automated feedback generation."
       stack: "Python, Celery, AWS SQS, OpenAI, Postgres"
@@ -111,8 +111,8 @@
   dates: "Mar 2023 - Apr 2024"
   advisor: "Sara Hooker"
   bullets:
-    - text: "Built the web platform used to collect human annotations and contributed data for the Aya multilingual instruction-tuning dataset; published at ACL 2024."
-      text_casual: "Built the web platform used to collect multilingual human annotations for the Aya instruction-tuning dataset (ACL 2024) — SSO, annotation workflow, analytics, RTL support."
+    - text: "One of three people who built the web platform used to collect human annotations for the Aya multilingual instruction-tuning dataset, and a data contributor; published at ACL 2024."
+      text_casual: "One of three people who built the web platform used to collect multilingual human annotations for the Aya instruction-tuning dataset (ACL 2024) — SSO, annotation workflow, analytics, RTL support."
       stack_casual: "Next.js, NestJS, PostgreSQL, GCP"
 
 - id: wso2-senior-dse
