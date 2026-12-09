@@ -174,5 +174,13 @@ content can tip it to four, which is not a failure but is a regression worth
 noticing, so check after any `data/` change that lands in the casual CV:
 
 ```sh
-pdfinfo public/cv/ats-cv.pdf | grep Pages
+for f in casual ats; do pdfinfo public/cv/$f-cv.pdf | grep Pages; done
 ```
+
+The casual CV has the same problem with a sharper edge: page 1 holds all of
+experience before an unconditional page break, so an overflow doesn't flow, it
+strands, and leaves page 2 mostly empty. It silently grew to four pages once
+(fixed 2026-12-10). It should be two; the same check covers it. To win back
+room, prefer dropping casual entries that repeat a role already listed (a
+project that is also a bullet) and `text_casual` rewrites of bullets that wrap
+by a word, over touching the spacing constants.
