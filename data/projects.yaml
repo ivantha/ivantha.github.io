@@ -3,12 +3,12 @@
 
 - id: atlas-rl
   include_in: [academic, casual]
-  name_casual: "ATLAS-RL — RL Thesis Line"
+  name_casual: "ATLAS-RL — MSc Thesis"
   name_academic: "ATLAS-RL: From Sensors to Perception — Prescription over Search in Open-World RL Agents"
-  stack_casual: "Reinforcement Learning | JAX | Crafter | Craftax | DDQN | WandB | Python"
+  stack_casual: "JAX | DDQN | Craftax | WandB | Python"
   stack_academic: "Reinforcement Learning, JAX, Crafter/Craftax, DDQN, WandB, Python"
   description: "Seven-experiment MSc thesis line on prescription-over-search RL agents in open-world environments."
-  description_casual: "Seven-experiment MSc thesis line on RL agents — prescribed and emergent foveation, sensory curricula on pixel DDQN, GA-optimized intrinsic rewards, joint reward-sensory coevolution, and a paired-offset diagnostic for selection-bias-resistant hyperparameter reevaluation."
+  description_casual: "Search-picked winners lie: across 6 studies and \\~600M environment steps, 94 of 98 RL configurations selected by search scored lower on fresh retraining. Turned it into a single-GPU winner's-curse correction (IJCAI-ECAI 2026 workshop)."
   description_academic: "MSc thesis line organised across four strands — prescribed foveation, emergent foveation, sensory curricula on pixel DDQN, and joint reward-sensory coevolution on Craftax — with a cross-cutting thread on selection-bias-resistant hyperparameter reevaluation (Paired-Offset Reevaluation). One paper from the line was accepted at the GlobalSouthAI workshop at IJCAI-ECAI 2026."
 
 - id: workflow-editor

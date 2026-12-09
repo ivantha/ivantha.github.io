@@ -185,6 +185,8 @@
   str(s)
     .replace(regex("#super\[([^\]]*)\]"), m => m.captures.at(0))
     .replace(regex("_([^_]+)_"), m => m.captures.at(0))
+    // `\~` in data is a literal tilde to the variants that eval; unescape to match.
+    .replace(regex("\\\\(.)"), m => m.captures.at(0))
     .trim()
 }
 

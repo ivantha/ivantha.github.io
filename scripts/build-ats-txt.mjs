@@ -40,6 +40,7 @@ const plain = (s) =>
         : String(s)
               .replace(/#super\[([^\]]*)\]/g, "$1")
               .replace(/_([^_]+)_/g, "$1")
+              .replace(/\\(.)/g, "$1")
               .trim()
 
 const dates = (s) => plain(s).replace(/[–—]/g, "-")
