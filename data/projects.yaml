@@ -95,7 +95,7 @@
   description_academic: "Privacy-preserving training layer over TensorFlow enabling model fitting on homomorphically encrypted tensors across a distributed worker network; research-intern project at UCSC DCG."
 
 - id: tessta
-  include_in: [academic, casual]
+  include_in: [academic]
   name: "TessTA"
   stack_casual: "React | TypeScript | Java | Spring Boot | Hibernate | Tesseract | AWS"
   stack_academic: "Tesseract, OCR, React, Java, Spring Boot, AWS"
@@ -144,7 +144,7 @@
   description_academic: "Image-processing pipeline quantifying and comparing elasticity of sports bras from deformation imagery under controlled loading."
 
 - id: domain-matching
-  include_in: [academic, casual]
+  include_in: [academic]
   name: "Machine Learning based Internet Domain Entity Matching and its Applications"
   stack_casual: "ML | Scikit-learn | TensorFlow | Python"
   stack_academic: "Machine Learning, Scikit-learn, TensorFlow, Python"

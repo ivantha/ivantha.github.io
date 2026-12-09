@@ -22,10 +22,12 @@
   dates: "Sep 2026 - Present"
   bullets:
     - text: "Co-founded and launched Distari, a research-paper library that parses academic PDFs, summarises each into a structured brief, and links papers through their references. Launched publicly as v1.0 in Oct. 2026 at distari.com."
+      text_casual: "Co-founded Distari, a research-paper library that parses academic PDFs, summarises each into a structured brief, and links papers through their references; launched v1.0 in Oct. 2026 at distari.com."
     - text: "Designed and built most of the platform: a Go API and background worker on PostgreSQL with pgvector, a React web app, a Flutter app for desktop and mobile, a browser capture extension, and Terraform-managed infrastructure on GCP Cloud Run."
+      text_casual: "Built most of the platform: a Go API and worker on PostgreSQL with pgvector, a React web app, a Flutter app for desktop and mobile, a browser extension, and Terraform-managed infrastructure on GCP Cloud Run."
       stack: "Go, PostgreSQL, pgvector, React, TypeScript, Flutter, Terraform, GCP"
       include_in: [casual]
-    - text: "Set up credit-based billing through Paddle as merchant of record, with separate dev and production environments and tagged releases."
+    - text: "Set up credit-based billing via Paddle (merchant of record) with separate dev and production environments."
       include_in: [casual]
 
 - id: iit-fyp-supervisor
@@ -49,9 +51,12 @@
   advisor: "Prof. Juho Kim"
   bullets:
     - text: "Investigated when a graph-structured workflow representation helps a user more than a plain written answer, and which of its properties does the work."
+      include_in: [academic]
     - text: "Assembled a nineteen-paper related-work library and coded nine node-link systems against a common grid, finding that incremental re-execution depends on standing-dependency edges plus a cache rather than on graph structure as such, and that seven distinct edge meanings are conflated across the literature."
       text_casual: "Assembled a nineteen-paper related-work library and coded nine node-link systems against a common grid, finding that incremental re-execution depends on standing-dependency edges plus a cache rather than on graph structure as such."
+      include_in: [academic]
     - text: "Built Workflow Editor, a dual-view research prototype pairing an agent's written report with the provenance graph that produced it, in which every figure is validated against the computation that emitted it before the report renders."
+      text_casual: "Built Workflow Editor, a dual-view research prototype pairing an agent's written report with the provenance graph that produced it, validating every figure against the computation that emitted it."
       stack: "TypeScript, React, Express, Gemini, GCP Cloud Run"
 
 - id: colombo-hci-lab-research-assistant
@@ -86,10 +91,11 @@
     - text: "Built an LLM-backed platform that predicts a respondent's survey answers from their prior response history."
       stack: "FastAPI, Python, React, TypeScript, LangChain, OpenAI, AWS"
     - text: "Designed the translation backend for a low-code system compiling graph-structured workflows into executable code."
+      text_casual: "Designed the translation backend for a low-code system that compiles graph workflows into executable code."
       stack: "Python, LlamaIndex, OpenAI, Anthropic"
       include_in: [academic, casual]
     - text: "Engineered a multi-transport LLM gateway (REST and gRPC) with Postgres-backed key rotation, vendor allow/deny policies, OpenAI/Anthropic fallback, and request-level tracing."
-      text_casual: "Engineered a multi-transport LLM gateway (REST/gRPC) with key rotation, vendor fallback (OpenAI/Anthropic), and request-level tracing."
+      text_casual: "Built a multi-transport LLM gateway (REST/gRPC) with key rotation, OpenAI/Anthropic fallback, and tracing."
       stack: "NestJS, TypeScript, PostgreSQL, gRPC, OpenAI, Anthropic"
     - text: "Implemented a Celery-on-SQS transcript evaluation service with Pydantic-enforced response schemas, streamed scoring via an internal OpenAI proxy, and Postgres-backed result sync with automated feedback generation."
       stack: "Python, Celery, AWS SQS, OpenAI, Postgres"
@@ -125,6 +131,7 @@
   dates: "Nov 2021 - Aug 2023"
   bullets:
     - text: "Trained and deployed classification, regression, and clustering models driving product adoption and user-engagement metrics."
+      text_casual: "Trained and deployed classification, regression, and clustering models for product adoption and engagement."
     - text: "Built internal analytics dashboards exposing model performance, A/B test outcomes, and business KPIs."
     - text: "Standardized team practice for experiment tracking, model versioning, and reproducible evaluation pipelines."
 
@@ -150,7 +157,7 @@
   dates: "Apr 2021 - Oct 2021"
   bullets:
     - text: "Performed exploratory analysis on product-usage telemetry and built predictive models to surface adoption trends."
-      text_casual: "Analyzed product-usage telemetry and built predictive models to surface adoption trends; scoped ML opportunities with product and engineering stakeholders."
+      text_casual: "Analyzed product-usage telemetry, modeled adoption trends, and scoped ML work with product teams."
     - text: "Scoped ML opportunities with product and engineering stakeholders and presented findings to technical and non-technical audiences."
       include_in: [academic]
 
@@ -169,7 +176,7 @@
       include_in: [academic]
 
 - id: ucsc-research-intern
-  include_in: [academic, casual]
+  include_in: [academic]
   category: research
   role: "Research Intern"
   company_academic: "University of Colombo School of Computing - Distributed Computing Group"
@@ -184,7 +191,7 @@
       include_in: [academic]
 
 - id: cern-gsoc
-  include_in: [academic, casual]
+  include_in: [academic]
   category: professional
   role: "Student Developer"
   company: "CERN-HSF - Google Summer of Code"
