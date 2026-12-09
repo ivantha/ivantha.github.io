@@ -42,7 +42,7 @@ every link sets as plain text, because Upwork forbids off-platform contact
 details in proposal attachments. It goes to the gitignored `cv/build/`, never
 `public/`, so it is not deployed; rebuild it when the CV changes.
 
-Requires `typst >= 0.13` for the CV build. The site itself needs Node
+Requires `typst >= 0.15` for the CV build (0.13 mis-encodes "C++" in the PDF text layer). The site itself needs Node
 22+ (24 recommended; see `.nvmrc`) and pnpm 10+.
 
 To regenerate the social-share card (`public/og.png`, 1200×630) after
@@ -128,7 +128,7 @@ public/
 
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which:
 
-1. Sets up Node 24 and Typst 0.13.
+1. Sets up Node 24 and Typst 0.15.1.
 2. Runs `pnpm install --frozen-lockfile` and `pnpm run build` (which
    chains `build:cv` → `astro build`).
 3. Uploads `dist/` and deploys to GitHub Pages.

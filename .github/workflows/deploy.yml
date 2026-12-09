@@ -52,7 +52,7 @@ jobs:
             - name: Setup Typst
               uses: typst-community/setup-typst@v3
               with:
-                  typst-version: "0.13.0"
+                  typst-version: "0.15.1"
             - name: Setup Pages
               uses: actions/configure-pages@v5
             - name: Install dependencies

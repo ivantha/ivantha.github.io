@@ -33,7 +33,7 @@ just watch-ats
 just clean
 ```
 
-Requires `typst` (>= 0.13) and `just` on PATH.
+Requires `typst` (>= 0.15) and `just` on PATH.
 
 Outputs:
 
