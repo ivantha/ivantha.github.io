@@ -1,4 +1,4 @@
-// Build public/cv/ats-cv.txt — the plain-text twin of the ATS PDF.
+// Build public/cv/Oshan-Mudannayake-CV-Plain.txt — the plain-text twin of the ATS PDF.
 //
 // Why a second generator rather than extracting the PDF: job forms very often
 // ask you to PASTE a résumé into a textarea rather than upload a file, and text
@@ -17,7 +17,7 @@ import { fileURLToPath } from "node:url"
 import { parse } from "yaml"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
-const OUT = join(root, "public/cv/ats-cv.txt")
+const OUT = join(root, "public/cv/Oshan-Mudannayake-CV-Plain.txt")
 
 // --- Port of cv/common/loaders.typ -------------------------------------------
 //

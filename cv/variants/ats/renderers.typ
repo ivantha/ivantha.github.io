@@ -10,7 +10,7 @@
 // everything outside that list is free, and this file now spends it.
 //
 // The specific defects this file exists to avoid, all measured on the shipped
-// casual-cv.pdf with pypdf (see scripts/check-ats.py):
+// Oshan-Mudannayake-CV.pdf with pypdf (see scripts/check-ats.py):
 //
 //   - multi-column grids, which extractors serialise in unpredictable order
 //   - Font Awesome glyphs, which land in the text layer as U+F0xx private-use

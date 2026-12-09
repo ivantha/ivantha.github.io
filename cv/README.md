@@ -37,13 +37,15 @@ Requires `typst` (>= 0.15) and `just` on PATH.
 Outputs go to `../public/cv/`, the same folder the `pnpm build:cv*` scripts
 write to, so `just` and `pnpm` never leave two different copies of a CV:
 
-- `academic-cv.pdf`
-- `casual-cv.pdf`
-- `ats-cv.pdf` and its plain-text twin `ats-cv.txt`
-- `casual-cv-no-contact.pdf` (only from `just casual-no-contact`; CI never
+- `Oshan-Mudannayake-CV-Academic.pdf` (academic)
+- `Oshan-Mudannayake-CV.pdf` (casual)
+- `Oshan-Mudannayake-CV-Plain.pdf` (ATS) and its plain-text twin `Oshan-Mudannayake-CV-Plain.txt`
+- `Oshan-Mudannayake-CV-Upwork.pdf` (only from `just casual-no-contact`; CI never
   builds it, so it is never deployed)
 
 `just clean` deletes that folder.
+
+The names carry Oshan's name because the uploaded file's name is what a recruiter sees, and the ATS variant is `Plain` rather than `ATS` for the same reason. Renaming one breaks its `ivantha.com/cv/` URL, which GitHub Pages cannot redirect.
 
 ## Fonts
 
@@ -143,7 +145,7 @@ check after touching the font, the size, or that flag. It is worth confirming
 the check still has teeth as well:
 
 ```sh
-python3 scripts/check-ats.py --expect-fail public/cv/casual-cv.pdf
+python3 scripts/check-ats.py --expect-fail public/cv/Oshan-Mudannayake-CV.pdf
 ```
 
 The check also asserts that the page footer is glued to nothing on either side.
@@ -174,7 +176,7 @@ content can tip it to four, which is not a failure but is a regression worth
 noticing, so check after any `data/` change that lands in the casual CV:
 
 ```sh
-for f in casual ats; do pdfinfo public/cv/$f-cv.pdf | grep Pages; done
+for f in CV CV-Plain; do pdfinfo public/cv/Oshan-Mudannayake-$f.pdf | grep Pages; done
 ```
 
 The casual CV has the same problem with a sharper edge: page 1 holds all of

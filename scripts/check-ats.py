@@ -13,8 +13,8 @@ invisible on screen and invisible to pdftotext, which is exactly why it needs a
 test rather than an eyeball.
 
 Usage:
-    python3 scripts/check-ats.py public/cv/ats-cv.pdf
-    python3 scripts/check-ats.py --expect-fail public/cv/casual-cv.pdf
+    python3 scripts/check-ats.py public/cv/Oshan-Mudannayake-CV-Plain.pdf
+    python3 scripts/check-ats.py --expect-fail public/cv/Oshan-Mudannayake-CV.pdf
 
 Exits non-zero when a check fails (or, under --expect-fail, when they all pass —
 a check that cannot fail on known-bad input is testing nothing).

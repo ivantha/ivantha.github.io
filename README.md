@@ -21,18 +21,18 @@ pnpm build            # runs build:cv, then astro build
 To rebuild just the CVs:
 
 ```sh
-pnpm build:cv         # produces public/cv/{academic,casual,ats}-cv.pdf + ats-cv.txt
+pnpm build:cv         # produces public/cv/Oshan-Mudannayake-CV{,-Academic,-Plain}.pdf + Oshan-Mudannayake-CV-Plain.txt
 pnpm build:cv:academic
 pnpm build:cv:casual
 pnpm build:cv:ats
 pnpm check:cv:ats     # assert the ATS PDF survives text extraction
-pnpm build:cv:no-contact  # public/cv/casual-cv-no-contact.pdf, for Upwork
+pnpm build:cv:no-contact  # public/cv/Oshan-Mudannayake-CV-Upwork.pdf, for Upwork
 ```
 
 The **ATS variant** is a deliberately plain single-column rendering of the
 casual CV, for job-application forms that machine-parse an upload. It ships
-alongside a plain-text twin (`ats-cv.txt`) for forms that ask you to paste
-instead. It is published at `/cv/ats-cv.pdf` but linked from nowhere — the
+alongside a plain-text twin (`Oshan-Mudannayake-CV-Plain.txt`) for forms that ask you to paste
+instead. It is published at `/cv/Oshan-Mudannayake-CV-Plain.pdf` but linked from nowhere — the
 casual CV remains the one the site shows. See `cv/README.md` for why it exists
 and how to verify it.
 
@@ -117,7 +117,7 @@ refresh the PDFs.
 
 ```
 public/
-├── cv/                  # built academic-cv.pdf + casual-cv.pdf (gitignored)
+├── cv/                  # built Oshan-Mudannayake-CV-Academic.pdf + Oshan-Mudannayake-CV.pdf (gitignored)
 ├── papers/              # research paper PDFs
 ├── posters/             # research / talk posters
 ├── certificates/        # course + competition certificate PDFs
