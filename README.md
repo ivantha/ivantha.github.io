@@ -26,7 +26,7 @@ pnpm build:cv:academic
 pnpm build:cv:casual
 pnpm build:cv:ats
 pnpm check:cv:ats     # assert the ATS PDF survives text extraction
-pnpm build:cv:no-contact  # cv/build/casual-cv-no-contact.pdf, for Upwork
+pnpm build:cv:no-contact  # public/cv/casual-cv-no-contact.pdf, for Upwork
 ```
 
 The **ATS variant** is a deliberately plain single-column rendering of the
@@ -39,8 +39,12 @@ and how to verify it.
 The **no-contact copy** is the casual CV built with `--input contact=false`: the
 header keeps only the location (no email, phone, site or profile links) and
 every link sets as plain text, because Upwork forbids off-platform contact
-details in proposal attachments. It goes to the gitignored `cv/build/`, never
-`public/`, so it is not deployed; rebuild it when the CV changes.
+details in proposal attachments. It sits in `public/cv/` beside the others but is
+never deployed: CI runs `pnpm build`, which doesn't build it, so it only exists
+locally. Rebuild it when the CV changes.
+
+Every CV build, `pnpm` or `just`, writes to `public/cv/` (gitignored) and
+nowhere else, so there is only ever one copy of each CV to open.
 
 Requires `typst >= 0.15` for the CV build (0.13 mis-encodes "C++" in the PDF text layer). The site itself needs Node
 22+ (24 recommended; see `.nvmrc`) and pnpm 10+.

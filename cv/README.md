@@ -16,7 +16,6 @@ variants/
   ats/             # plain single column, 3 pages. Machine-readable first,
                    # but readable too — see the spacing ladder in its
                    # renderers.typ.
-build/             # generated PDFs (gitignored)
 ```
 
 ## Build
@@ -35,15 +34,16 @@ just clean
 
 Requires `typst` (>= 0.15) and `just` on PATH.
 
-Outputs:
+Outputs go to `../public/cv/`, the same folder the `pnpm build:cv*` scripts
+write to, so `just` and `pnpm` never leave two different copies of a CV:
 
-- `build/academic-cv.pdf`
-- `build/casual-cv.pdf`
-- `build/ats-cv.pdf`
+- `academic-cv.pdf`
+- `casual-cv.pdf`
+- `ats-cv.pdf` and its plain-text twin `ats-cv.txt`
+- `casual-cv-no-contact.pdf` (only from `just casual-no-contact`; CI never
+  builds it, so it is never deployed)
 
-Note that `just` does not produce `ats-cv.txt` — the plain-text twin is written
-by `node scripts/build-ats-txt.mjs`, which the npm scripts run and the justfile
-does not. Use `pnpm build:cv:ats` when you want both.
+`just clean` deletes that folder.
 
 ## Fonts
 
