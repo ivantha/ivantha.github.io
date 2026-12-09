@@ -11,7 +11,7 @@ common/loaders.typ # shared YAML loader + variant-filter helpers
 fonts/             # shared font pool (Linux Libertine, IBM Plex Sans,
                    # JetBrains Mono, Font Awesome 6)
 variants/
-  academic/        # serif, Linux Libertine, 6 pages. main.typ + renderers.typ
+  academic/        # serif, Linux Libertine, 8 pages. main.typ + renderers.typ
   casual/          # dark, IBM Plex Sans + JetBrains Mono, 2 pages.
   ats/             # plain single column, 3 pages. Machine-readable first,
                    # but readable too — see the spacing ladder in its
@@ -169,7 +169,7 @@ reasoning and the per-constant instance counts are in `variants/ats/renderers.ty
 
 ### Keeping it to three pages
 
-The document is budgeted to exactly three pages and has ~44pt of slack. Adding
+The document is budgeted to exactly three pages and has ~25pt of slack (measured 2026-12-10). Adding
 content can tip it to four, which is not a failure but is a regression worth
 noticing, so check after any `data/` change that lands in the casual CV:
 

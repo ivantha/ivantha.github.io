@@ -12,7 +12,7 @@
   description_academic: "MSc thesis line organised across four strands — prescribed foveation, emergent foveation, sensory curricula on pixel DDQN, and joint reward-sensory coevolution on Craftax — with a cross-cutting thread on selection-bias-resistant hyperparameter reevaluation (Paired-Offset Reevaluation). One paper from the line was accepted at the GlobalSouthAI workshop at IJCAI-ECAI 2026."
 
 - id: workflow-editor
-  include_in: [academic, casual]
+  include_in: [academic]
   name_casual: "Workflow Editor — Report + Provenance Graph"
   name_academic: "Workflow Editor: Dual-View Provenance for Agent-Generated Analyses"
   stack_casual: "HCI | LLM Agents | Provenance | TypeScript | React | Gemini"
@@ -36,7 +36,7 @@
   description_academic: "Working research direction on small (≤3B parameter) vision-language models that improve themselves through self-distillation scored by a learned verifier head, with no external teacher. Position document covers verifier-weighted self-distillation as the primary line."
 
 - id: south-asia-deepfake-detection
-  include_in: [academic, casual]
+  include_in: [academic]
   name: "Deepfake Detection in South Asia"
   stack_casual: "Deepfake Detection | Machine Learning | Computer Vision | HCI"
   stack_academic: "Deepfake Detection, Machine Learning, Computer Vision, HCI"
