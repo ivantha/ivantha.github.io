@@ -148,6 +148,14 @@ the check still has teeth as well:
 python3 scripts/check-ats.py --expect-fail public/cv/Oshan-Mudannayake-CV.pdf
 ```
 
+Measured 2026-12-10 (Typst 0.15.1, pypdf 6.19): the casual CV no longer shreds. Its
+phrases extract intact, and the check fails it only on the Font Awesome glyphs in the
+contact lines and the underscore fused to the surname. The ATS variant is still the one
+to upload: those two failures remain, page 2's columns extract interleaved
+(`SKILLS languages = Python ATLAS-RL`), and `kerning: false` keeps it safe if a font or
+Typst change brings the shredding back. So the teeth check now passes on those two
+failures, not on shredding.
+
 The check also asserts that the page footer is glued to nothing on either side.
 That footer exists only because of those two assertions — the casual variant's
 prints flush against the next heading and extracts as `1 / 2PROJECTS`. If they
