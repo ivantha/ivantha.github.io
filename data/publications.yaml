@@ -25,7 +25,7 @@ items:
       - { name: "S. Herath" }
       - { name: "Y. R. Shrestha" }
     title: "One Quarter of the World, Underserved: Deepfake Detection for South Asia"
-    venue: "Under review at ACM Computing Surveys"
+    venue: "Under review at Journal of Cybersecurity"
 
   - venue_type: "Journal"
     include_in: []
